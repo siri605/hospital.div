@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #ffffff;
+            padding: 20px;
+        }
+        h2 {
+            color: #1976d2;
+            text-align: center;
+        }
+        table {
+            margin: auto;
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        td {
+            padding: 8px;
+        }
+        input, select {
+            padding: 5px;
+        }
+        input[type="submit"], input[type="reset"] {
+            padding: 8px 15px;
+            background-color: #1976d2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Book an Appointment</h2>
+    <p>Please fill out the form below to schedule an appointment with our doctors.</p>
+
+    <!-- Form starts here -->
+    <form action="success.html" method="post" target="content">
+        <table>
+            <tr>
+                <td>Full Name:</td>
+                <td><input type="text" name="name" required></td>
+            </tr>
+
+            <tr>
+                <td>Age:</td>
+                <td><input type="number" name="age" required></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td>Contact Number:</td>
+                <td><input type="text" name="phone" required></td>
+            </tr>
+
+            <tr>
+                <td>Department:</td>
+                <td>
+                    <select name="department" required>
+                        <option value="">--Select Department--</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Orthopedics">Orthopedics</option>
+                        <option value="Neurology">Neurology</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="General">General Medicine</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Preferred Date:</td>
+                <td><input type="date" name="date" required></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Book Appointment">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <p>Our staff will contact you soon to confirm your appointment.</p>
+</body>
+</html>

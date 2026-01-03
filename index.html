@@ -1,0 +1,76 @@
+\<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+        }
+
+        /* Top section (30%) */
+        .top {
+            height: 30%;
+            display: flex;
+        }
+
+        .logo {
+            width: 20%;
+            border-right: 1px solid #ccc;
+        }
+
+        .title {
+            width: 80%;
+        }
+
+        /* Bottom section (70%) */
+        .bottom {
+            height: 70%;
+            display: flex;
+        }
+
+        .menu {
+            width: 30%;
+            border-right: 1px solid #ccc;
+        }
+
+        .content {
+            width: 70%;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TOP PART -->
+    <div class="top">
+        <div class="logo">
+            <iframe src="image.html"></iframe>
+        </div>
+
+        <div class="title">
+            <iframe src="hospital.html"></iframe>
+        </div>
+    </div>
+
+    <!-- BOTTOM PART -->
+    <div class="bottom">
+        <div class="menu">
+            <iframe src="menu.html"></iframe>
+        </div>
+
+        <div class="content">
+            <iframe src="blank.html" name="content"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
